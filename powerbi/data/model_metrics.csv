@@ -1,0 +1,11 @@
+fold,option,model,train_days,days,mae,mae_heating,mae_off,bias,who_accuracy
+validation,all history,seasonal baseline,647,354,12.807,22.576,3.148,7.873,0.833
+validation,all history,gradient boosting,647,354,11.383,19.829,3.032,-2.11,0.879
+validation,last 2 years,seasonal baseline,412,354,12.151,21.189,3.215,6.102,0.833
+validation,last 2 years,gradient boosting,412,354,11.204,19.548,2.954,-1.899,0.879
+validation,"all history, no BLH",seasonal baseline,647,354,12.807,22.576,3.148,7.873,0.833
+validation,"all history, no BLH",gradient boosting,647,354,8.996,15.278,2.785,3.412,0.867
+validation,"last 2 years, no BLH",seasonal baseline,412,354,12.151,21.189,3.215,6.102,0.833
+validation,"last 2 years, no BLH",gradient boosting,412,354,9.428,16.072,2.858,2.865,0.876
+test,"all history, no BLH",seasonal baseline,1001,398,11.1,17.559,3.664,-0.684,0.812
+test,"all history, no BLH",gradient boosting,1001,398,10.155,16.103,3.306,1.381,0.822

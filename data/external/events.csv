@@ -1,0 +1,5 @@
+date,event,type,source,verified
+2024-03-01,Kazakhstan moves to a single time zone (UTC+5),data,Government of Kazakhstan,no
+2026-10-31,TPP-2: new gas boiler house starts supplying heat,tec2,https://samruk-energy.kz/ru/press-center/vse-novosti/3011-predsedatel-pravleniya-ao-samruk-energo-proveril-khod-modernizatsii-tets-2-i-rekonstruktsii-tets-3,yes
+2026-11-25,TPP-2: third gas turbine fired up (phased commissioning),tec2,https://samruk-energy.kz/ru/press-center/vse-novosti/3011-predsedatel-pravleniya-ao-samruk-energo-proveril-khod-modernizatsii-tets-2-i-rekonstruktsii-tets-3,yes
+2026-12-25,TPP-2: planned full connection of gas equipment (plan),tec2_plan,https://primeminister.kz/ru/news/modernizaciya-tec-2-almaty-na-zavershayushchey-stadii-hod-rabot-proveril-pervyy-zamestitel-premer-ministra-32170,yes

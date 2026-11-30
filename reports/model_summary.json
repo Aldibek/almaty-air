@@ -1,0 +1,9 @@
+{
+  "chosen_option": "all history, no BLH",
+  "test_gain_mae": 0.95,
+  "test_gain_ci95": [
+    -0.54,
+    2.52
+  ],
+  "test_months_model_better": "11/14"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Almaty Air (dark)",
+  "dataColors": ["#EC8B3A", "#7CC4FF", "#3FB27F", "#E6B84A", "#D9483B", "#C792EA", "#8E2C6B", "#9AA0A6"],
+  "good": "#3FB27F",
+  "neutral": "#E6B84A",
+  "bad": "#D9483B",
+  "maximum": "#8E2C6B",
+  "center": "#E6B84A",
+  "minimum": "#3FB27F",
+  "background": "#0F1218",
+  "foreground": "#E8E6E3",
+  "tableAccent": "#EC8B3A",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#E8E6E3"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#E8E6E3"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#C9CDD2"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#FFFFFF"}
+  },
+  "visualStyles": {
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#0F1218"}}, "transparency": 0}]}},
+    "*": {"*": {
+      "background": [{"show": true, "color": {"solid": {"color": "#171B24"}}, "transparency": 0}],
+      "border": [{"show": true, "color": {"solid": {"color": "#2A3040"}}, "radius": 12}],
+      "title": [{"fontColor": {"solid": {"color": "#E8E6E3"}}}]
+    }}
+  }
+}

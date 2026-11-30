@@ -1,0 +1,14 @@
+feature,mae_increase,std
+doy_cos,4.449,0.479
+temp_mean_prev,2.318,0.403
+temp_max,0.826,0.085
+precip_sum_prev,0.572,0.149
+wind_mean_prev,0.548,0.123
+precip_sum,0.383,0.185
+wind_mean,0.279,0.142
+temp_mean,0.214,0.102
+snow_sum,0.09,0.064
+doy_sin,0.03,0.078
+dow,-0.014,0.039
+humidity_mean,-0.063,0.179
+temp_min,-0.294,0.083
