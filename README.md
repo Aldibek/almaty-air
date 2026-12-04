@@ -81,4 +81,4 @@ not causes; nothing about the 2026 TPP-2 conversion yet.
 - [x] Reproducible code + notebooks
 - [ ] Power BI dashboard — build following [`powerbi/README.md`](powerbi/README.md) (Windows or app.powerbi.com), save `.pbix` + demo video
 - [ ] Report (3–5 pages) and slides
-- [x] Code on GitHub: https://github.com/Aldibek/almaty-air (private — add the instructor as a collaborator or make it public before submission)
+- [x] Code on GitHub (public): https://github.com/Aldibek/almaty-air
